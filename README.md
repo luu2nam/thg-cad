@@ -1,4 +1,4 @@
-# THG CAD — plugin AutoCAD 2025 / 2026 / 2027
+# THG CAD — plugin AutoCAD 2022 – 2027
 
 Bộ công cụ AutoCAD cho bản vẽ mỏ. © 2026 Lưu Hải Nam.
 
@@ -6,33 +6,43 @@ Kho này **chỉ chứa bộ cài** (mục [Releases](../../releases)). Mã ngu�
 
 ## Tính năng
 
-| Lĩnh vực | Có gì |
+| Tab trên Ribbon | Có gì |
 |---|---|
-| **Lộ thiên** | Nhập điểm máy đo (TXT/CSV, tự đổi X/Y VN-2000), kiểm tra số liệu điểm cos, bề mặt TIN theo kỳ, đồng mức, mặt 3D, xem 3D so sánh các kỳ; hệ tuyến và mặt cắt nhiều bề mặt (tô đào / đắp, mức tầng, dải số liệu); kế hoạch trên mặt cắt (vẽ, sửa đỉnh, lên bình đồ, xuất toạ độ); khối lượng giữa 2 bề mặt theo mức, tách than, xuất Excel; cung độ vận chuyển bình quân; thiết kế tầng, taluy, dốc đường |
-| **In ấn** | Bôi đen là nhận khung, in PDF hàng loạt đúng khung, ghép 1 PDF có mục lục, sẵn sàng ký số; hồ sơ in dùng chung nhiều máy; in máy in giấy / plotter |
-| **Tiện ích** | Chuẩn hóa layer bản vẽ cũ về chuẩn layer THG, danh mục layer chuẩn dùng chung |
-| Hầm lò, Thông gió | Đang phát triển |
+| **THG Hầm lò** | Vẽ tờ hộ chiếu ngã ba (lò bằng, lò thượng, lò ngầm: chiếu bằng, mặt cắt, bảng chỉ tiêu, khung A3); tiết diện lò. Đang phát triển: trình tự dựng vì, hộ chiếu khoan nổ mìn, thông gió |
+| **THG Bản đồ** | Nhập điểm máy đo, điểm cos, bề mặt TIN theo kỳ, đồng mức, xem 3D và xuất 3D sang Blender; ký hiệu bản đồ, lưới và khung toạ độ; hệ toạ độ, mốc, giao hội, bình sai; trắc địa lò, cắm mốc, quan trắc |
+| **THG Khối lượng** | Hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch trên mặt cắt; khối lượng theo mặt cắt song song hoặc giữa hai bề mặt, bảng Excel; nghiệm thu; thiết kế tầng, taluy, đường mỏ, đường hào; nổ mìn |
+| **THG Địa chất** | Lỗ khoan, hào, giếng thăm dò; mặt cắt địa chất, tô nham thạch; vỉa, trữ lượng, bình đồ đẳng trị; địa chất đường lò |
+| **THG Tiện ích** | In PDF hàng loạt đúng khung, ghép PDF có mục lục, in máy in giấy; chuẩn hóa layer, đổi chữ sang Unicode, tìm và thay chữ |
 
 Trong AutoCAD: tab **THG CAD** trên Ribbon → **Hướng dẫn** — hướng dẫn từng bước, có nút "▶ Làm ngay" chạy thử trên bản vẽ.
 
 ## Cài đặt
 1. Vào [Releases](../../releases/latest), tải `THG-Setup-x.y.z.exe`.
-2. **Lưu bản vẽ và đóng AutoCAD.**
-3. Bấm đúp bộ cài, chọn **Cài cho mọi người trên máy** (khuyên dùng, cần quyền quản trị) — AutoCAD không hỏi "Load / Do Not Load" mỗi lần mở.
-   Không có quyền quản trị: chọn **Chỉ cài cho tôi**, khi AutoCAD hỏi thì bấm "Always Load".
+2. **Lưu bản vẽ và đóng AutoCAD** (chỉ khi cài bằng tay; cập nhật từ trong AutoCAD thì không cần).
+3. Bấm đúp bộ cài, đọc và đồng ý Điều khoản sử dụng. Bộ cài cài **một lần cho mọi tài khoản và mọi bản AutoCAD 2022 – 2027** trên máy
+   (`C:\Program Files\Autodesk\ApplicationPlugins` — AutoCAD tin cậy sẵn, không hỏi "Load / Do Not Load").
+   - Windows hiện hộp **User Account Control** ("Do you want to allow this app to make changes to your device?") ghi
+     **Unknown publisher** (Nhà phát hành không xác định) — bình thường, vì bộ cài chưa có chứng chỉ ký số thương mại. Bấm **Yes / Có**.
+   - Hộp đó đòi mật khẩu: tài khoản không có quyền quản trị — nhờ người quản trị máy nhập (chỉ cần lúc cài / cập nhật).
+   - Windows hiện "Windows protected your PC" (SmartScreen, tệp tải từ mạng): bấm **More info → Run anyway**.
 4. Mở AutoCAD → tab **THG CAD** → **Hướng dẫn** → đọc bài **"Bắt đầu: làm quen THG CAD"**.
 
 ## Dùng thử và kích hoạt
-- Cài xong được **dùng thử 7 ngày** (lần đầu mở AutoCAD có mạng Internet), đủ mọi tính năng.
+- Cài xong được **dùng thử 60 ngày** (lần đầu mở AutoCAD có mạng Internet), đủ mọi tính năng.
 - Sau đó nhập **mã kích hoạt** dạng `THG-XXXX-XXXX-XXXX` (xin tác giả Lưu Hải Nam hoặc nơi cung cấp THG CAD): tab **THG CAD → Kích hoạt**.
 - Đã kích hoạt thì dùng được không cần mạng tối đa 30 ngày; có mạng plugin tự gia hạn.
 - Đổi máy: cửa sổ Kích hoạt → **Hủy kích hoạt máy này**, rồi kích hoạt máy mới bằng cùng mã.
 
 ## Cập nhật
 - Có bản mới thì lúc mở AutoCAD plugin **tự nhắc**: cửa sổ "Có bản mới" và biểu tượng THG ở thanh trạng thái góc dưới phải.
-  Bấm **Tải và cài đặt** → đồng ý đóng AutoCAD → mở lại. Có thể chọn **Nhắc lại sau** hoặc **Bỏ qua bản này**.
+  Có thể chọn **Nhắc lại sau** hoặc **Bỏ qua bản này**.
+- Bấm **Cập nhật ngay** → **Yes** ở hộp quyền quản trị của Windows. Bản mới được cài ngay khi AutoCAD đang mở, cài xong chọn:
+  - **Mở lại AutoCAD ngay**: THG lưu bản vẽ, đóng rồi tự mở lại AutoCAD cùng các bản vẽ đang làm.
+  - **Để sau**: cứ làm tiếp, lần mở AutoCAD sau là bản mới.
+- Bấm nhầm No hoặc cài lỗi: bản đang dùng vẫn chạy bình thường, bấm **Thử lại** là cài tiếp.
+- **Đang dùng 3.0.1 trở về trước:** lần cập nhật đầu tiên AutoCAD vẫn tự đóng. Đợi hộp "Mở lại AutoCAD ngay?" rồi bấm **Yes**.
 - Kiểm tra bất cứ lúc nào: tab **THG CAD → Kiểm tra cập nhật**. Plugin không tự tải, không tự cài.
-- Sau khi cập nhật, cửa sổ **"Có gì mới"** tóm tắt thay đổi (xem lại: lệnh `THG_COGIMOI`).
+- Xem thay đổi của từng bản: tab **THG CAD → Có gì mới** (lệnh `THG_COGIMOI`).
 - Máy không có Internet: tải bộ cài mới ở máy khác, cài đè như lần đầu (không cần gỡ). Cấu hình riêng không bị mất.
 
 ## Gỡ cài đặt
@@ -46,3 +56,8 @@ Mỗi bản phát hành kèm file `.sha256`. Kiểm tra trong PowerShell:
 ```
 Get-FileHash .\THG-Setup-x.y.z.exe -Algorithm SHA256
 ```
+
+## Bản quyền
+© 2026 **Lưu Hải Nam**. Bảo lưu mọi quyền.
+THG CAD là phần mềm độc quyền: chỉ cài và dùng theo mã kích hoạt được cấp; không sao chép, dịch ngược hay phân phối lại khi chưa được
+tác giả cho phép. Điều khoản đầy đủ: `LICENSE.txt` trong thư mục cài; thư viện mã nguồn mở đi kèm: `THIRD-PARTY-NOTICES.txt`.
