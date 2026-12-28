@@ -8,9 +8,9 @@ Kho này **chỉ chứa bộ cài** (mục [Releases](../../releases)). Mã ngu�
 
 | Tab trên Ribbon | Có gì |
 |---|---|
-| **THG Hầm lò** | Vẽ tờ hộ chiếu ngã ba (lò bằng, lò thượng, lò ngầm: chiếu bằng, mặt cắt, bảng chỉ tiêu, khung A3); tiết diện lò. Đang phát triển: trình tự dựng vì, hộ chiếu khoan nổ mìn, thông gió |
+| **THG Hầm lò** | Vẽ tờ hộ chiếu ngã ba (lò bằng, lò thượng, lò ngầm: chiếu bằng, mặt cắt, bảng chỉ tiêu, khung A3); trình tự dựng vì chống; tiết diện lò. Đang phát triển: hộ chiếu khoan nổ mìn, thông gió |
 | **THG Bản đồ** | Nhập điểm máy đo, điểm cos, bề mặt TIN theo kỳ, đồng mức, xem 3D và xuất 3D sang Blender; ký hiệu bản đồ, lưới và khung toạ độ; hệ toạ độ, mốc, giao hội, bình sai; trắc địa lò, cắm mốc, quan trắc |
-| **THG Khối lượng** | Hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch trên mặt cắt; khối lượng theo mặt cắt song song hoặc giữa hai bề mặt, bảng Excel; nghiệm thu; thiết kế tầng, taluy, đường mỏ, đường hào; nổ mìn |
+| **THG Khối lượng** | Hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch trên mặt cắt; khối lượng theo mặt cắt song song hoặc giữa hai bề mặt, bảng Excel; nghiệm thu; thiết kế tầng, taluy, đường mỏ, đường hào; chuyển bản vẽ 2D sang 3D; nổ mìn |
 | **THG Địa chất** | Lỗ khoan, hào, giếng thăm dò; mặt cắt địa chất, tô nham thạch; vỉa, trữ lượng, bình đồ đẳng trị; địa chất đường lò |
 | **THG Tiện ích** | In PDF hàng loạt đúng khung, ghép PDF có mục lục, in máy in giấy; chuẩn hóa layer, đổi chữ sang Unicode, tìm và thay chữ |
 
