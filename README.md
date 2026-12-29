@@ -6,7 +6,7 @@ Kho này **chỉ chứa bộ cài** (mục [Releases](../../releases)). Mã ngu�
 
 ## Tính năng
 
-Thẻ THG trên Ribbon chia theo công việc. Mọi nút đều có lệnh gõ được từ dòng lệnh (`THG_HELP` liệt kê đủ).
+Thẻ THG trên Ribbon chia theo công việc, các khung nút đánh số theo thứ tự làm. Mọi nút đều có lệnh gõ được từ dòng lệnh (`THG_HELP` liệt kê đủ).
 
 | Tab trên Ribbon | Dùng để |
 |---|---|
@@ -18,38 +18,54 @@ Thẻ THG trên Ribbon chia theo công việc. Mọi nút đều có lệnh gõ 
 | **THG CAD** | Hướng dẫn, học thực hành, kích hoạt, cập nhật, góp ý |
 
 ### THG Hầm lò
-- **Bảng Hầm lò**: nhập tên lò, vì chống, bước chống, góc dốc, mã bộ một lần rồi vẽ từng tờ.
+**Hộ Chiếu Thi Công**
 - **Ngã ba**: chọn hai đường tim lò, ra tờ A3 có chiếu bằng, các mặt cắt và bảng chỉ tiêu. Lò bằng, lò thượng, lò ngầm tới 38°.
 - **Trình tự dựng vì**: tới 6 tờ, từ vì bắt mép tới khi có dầm tiến gương; số tờ, số mặt cắt nối tiếp tờ ngã ba.
 - **Khoan nổ mìn**: tick các hộ chiếu theo loại gương, tiết diện, bước chống. Mỗi tờ có sơ đồ lỗ khoan, bảng lý lịch, sơ đồ thuốc và kíp, biện pháp an toàn, biểu đồ chu kỳ, bảng chỉ tiêu. Tự thiết kế được hộ chiếu riêng, xuất Excel.
-- **Đổi tên lò một chỗ**: sửa ô TÊN LÒ phía trên khung, tiêu đề và ghi chú trên cả bộ tờ đổi theo.
-- Danh mục tiết diện lò dùng chung, khung A3, mặt cắt thép khung chống.
+- **Gắn tên lò**: sửa ô TÊN LÒ phía trên khung, tiêu đề và ghi chú trên cả bộ tờ đổi theo.
+- **Tiện ích và Tùy chọn**: danh mục tiết diện lò dùng chung, tạo chuẩn, khung A3, mặt cắt thép khung chống.
+
+Nút mờ trên thẻ này là tính năng sắp có: sơ đồ vị trí, thuyết minh, đánh khuôn, khoan thăm dò, thông gió - thoát nước.
 
 ### THG Bản đồ
-- **Điểm đo**: nhập tệp máy đo, điểm cos theo tỷ lệ, lọc điểm, đổi cao độ, xuất điểm ra tệp.
-- **Bề mặt và đồng mức**: bề mặt TIN theo kỳ, ranh giới, lỗ, lật cạnh; đồng mức để in, tô theo cao độ hoặc cấp dốc.
+**Bản đồ**
+- **Điểm đo**: nhập tệp máy đo, lấy cao độ theo chữ có sẵn, lọc điểm, đổi cao độ, nối điểm theo danh sách tên, xuất điểm ra tệp.
+- **Bề mặt**: bề mặt TIN theo kỳ, ranh giới, lỗ, lật cạnh; kiểm tra số liệu, tra cao độ, xem 3D.
+- **Đồng mức**: vẽ đồng mức, đồng mức để in, ghi nhãn; gán cao độ, nối, làm trơn đồng mức có sẵn; tô theo cao độ hoặc cấp dốc.
+- **Ký hiệu**: ký hiệu điểm, đường, vùng; vẽ theo mã, taluy; nhập MapInfo, làm sạch bản đồ.
+- **Khung & lưới**: mảnh bản đồ, khung xiên, khung theo tim, lưới toạ độ.
 - **Phối cảnh 3D**: xem 3D trong AutoCAD, tự nhận dạng địa hình mỏ, xuất sang Blender.
-- **Ký hiệu, khung và lưới**: ký hiệu điểm, đường, vùng; sửa đồng mức; mảnh bản đồ, lưới toạ độ, khung theo tim; nhập MapInfo.
-- **Trắc địa**: hệ toạ độ và chuyển đổi, danh mục mốc, giao hội, bình sai, thủy chuẩn; đo gương, trắc dọc, trắc ngang lò; cắm mốc, quan trắc, đám mây điểm.
+
+**Trắc địa**
+- **Khống chế và tính toán**: hệ toạ độ và chuyển đổi, danh mục mốc, sổ đo, bình sai, thủy chuẩn, giao hội.
+- **Trắc địa lò**: cho hướng, chuyền cao, đo gương, mét lò tháng, trắc dọc, trắc ngang lò, lò chợ.
+- **Bố trí và quan trắc**: cắm mốc, quan trắc, đám mây điểm.
 
 ### THG Khối lượng
-- **Mặt cắt song song**: hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch vẽ trên mặt cắt, đưa lên bình đồ, tính khối lượng.
+**Khối lượng**
+- **Mặt cắt song song**: hệ tuyến và mặt cắt nhiều bề mặt, mặt cắt từ đường vẽ sẵn, kế hoạch vẽ trên mặt cắt, đưa lên bình đồ, tính khối lượng.
 - **Hai bề mặt**: khối lượng theo lưới ô vuông, biểu đồ, bảng Excel.
 - **Nghiệm thu**: theo Thông tư 34/2018/TT-BCT, dự kiến và đối chiếu khối lượng.
-- **Thiết kế mỏ**: thiết kế tầng, đường hào, giao tuyến, taluy; chuyển bản vẽ 2D sang 3D.
+
+**Thiết kế mỏ**
+- **Thiết kế tầng**: vẽ đường có cao độ (theo cos, theo độ dốc, dời song song 3D), dựng tầng, đường hào, giao tuyến, taluy; chuyển bản vẽ 2D sang 3D.
 - **Đường mỏ**: tuyến, đường 3D, trắc dọc, trắc ngang, đào đắp, cắm cong, cung độ vận chuyển.
 - **Nổ mìn lộ thiên**: lưới lỗ khoan, lượng thuốc, kíp vi sai, đường cản W, sơ đồ bãi nổ, xem 3D.
 
 ### THG Địa chất
-- Lỗ khoan, hào, giếng thăm dò: vẽ lên bình đồ, xem 3D, tính khối lượng thăm dò.
-- Mặt cắt địa chất: tô nham thạch, đứt gãy, chiếu công trình thăm dò, khối lượng vỉa.
-- Vỉa và trữ lượng: chiều dày, độ tro, bề mặt vách và trụ, bình đồ đẳng trị, tính trữ lượng.
-- Địa chất đường lò: thành lò, gương lò, cột địa tầng.
+- **Lỗ khoan và thăm dò**: lỗ khoan, hào, giếng thăm dò; vẽ lên bình đồ, xem 3D, tính khối lượng thăm dò.
+- **Mặt cắt địa chất**: tô nham thạch, đứt gãy, chiếu công trình thăm dò, khối lượng vỉa.
+- **Vỉa và trữ lượng**: chiều dày, độ tro, dựng vỉa, bề mặt vách và trụ, bình đồ đẳng trị, tính trữ lượng.
+- **Địa chất đường lò**: thành lò, gương lò, cột địa tầng.
 
 ### THG Tiện ích
-- In PDF hàng loạt đúng khung, ghép PDF có mục lục, in ra máy in giấy.
-- Chuẩn hóa layer, thanh nổi layer; đổi chữ sang Unicode, tìm và thay chữ.
-- Bảng hai chiều với Excel, thống kê vật tư, bảng diện tích, xóa nét trùng, đánh số tăng dần, thay block hàng loạt.
+**In ấn**
+- In PDF hàng loạt đúng khung, in nhiều bản vẽ, ghép PDF có mục lục, in ra máy in giấy.
+
+**Công cụ**
+- **Layer & chữ**: chuẩn hóa layer, thanh nổi layer; đổi chữ sang Unicode, tìm và thay chữ.
+- **Vẽ & sửa**: xóa nét trùng, thêm đỉnh, vùng kín hàng loạt, đánh số tăng dần, thay block hàng loạt.
+- **Bảng biểu**: bảng hai chiều với Excel, thống kê vật tư, bảng diện tích.
 
 ### Học cách dùng
 Tab **THG CAD** có hai chỗ:
