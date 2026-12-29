@@ -6,15 +6,59 @@ Kho này **chỉ chứa bộ cài** (mục [Releases](../../releases)). Mã ngu�
 
 ## Tính năng
 
-| Tab trên Ribbon | Có gì |
-|---|---|
-| **THG Hầm lò** | Vẽ tờ hộ chiếu ngã ba (lò bằng, lò thượng, lò ngầm: chiếu bằng, mặt cắt, bảng chỉ tiêu, khung A3); trình tự dựng vì chống; tiết diện lò. Đang phát triển: hộ chiếu khoan nổ mìn, thông gió |
-| **THG Bản đồ** | Nhập điểm máy đo, điểm cos, bề mặt TIN theo kỳ, đồng mức, xem 3D và xuất 3D sang Blender; ký hiệu bản đồ, lưới và khung toạ độ; hệ toạ độ, mốc, giao hội, bình sai; trắc địa lò, cắm mốc, quan trắc |
-| **THG Khối lượng** | Hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch trên mặt cắt; khối lượng theo mặt cắt song song hoặc giữa hai bề mặt, bảng Excel; nghiệm thu; thiết kế tầng, taluy, đường mỏ, đường hào; chuyển bản vẽ 2D sang 3D; nổ mìn |
-| **THG Địa chất** | Lỗ khoan, hào, giếng thăm dò; mặt cắt địa chất, tô nham thạch; vỉa, trữ lượng, bình đồ đẳng trị; địa chất đường lò |
-| **THG Tiện ích** | In PDF hàng loạt đúng khung, ghép PDF có mục lục, in máy in giấy; chuẩn hóa layer, đổi chữ sang Unicode, tìm và thay chữ |
+Thẻ THG trên Ribbon chia theo công việc. Mọi nút đều có lệnh gõ được từ dòng lệnh (`THG_HELP` liệt kê đủ).
 
-Trong AutoCAD: tab **THG CAD** trên Ribbon → **Hướng dẫn** — hướng dẫn từng bước, có nút "▶ Làm ngay" chạy thử trên bản vẽ.
+| Tab trên Ribbon | Dùng để |
+|---|---|
+| **THG Hầm lò** | Lập bộ hộ chiếu lò: ngã ba, trình tự dựng vì, khoan nổ mìn |
+| **THG Bản đồ** | Điểm đo, bề mặt, đồng mức, phối cảnh 3D, ký hiệu, khung lưới; trắc địa |
+| **THG Khối lượng** | Mặt cắt, khối lượng, nghiệm thu; thiết kế tầng, đường mỏ, nổ mìn lộ thiên |
+| **THG Địa chất** | Lỗ khoan, mặt cắt địa chất, vỉa, trữ lượng, địa chất đường lò |
+| **THG Tiện ích** | In PDF hàng loạt, layer, chữ, bảng Excel |
+| **THG CAD** | Hướng dẫn, học thực hành, kích hoạt, cập nhật, góp ý |
+
+### THG Hầm lò
+- **Bảng Hầm lò**: nhập tên lò, vì chống, bước chống, góc dốc, mã bộ một lần rồi vẽ từng tờ.
+- **Ngã ba**: chọn hai đường tim lò, ra tờ A3 có chiếu bằng, các mặt cắt và bảng chỉ tiêu. Lò bằng, lò thượng, lò ngầm tới 38°.
+- **Trình tự dựng vì**: tới 6 tờ, từ vì bắt mép tới khi có dầm tiến gương; số tờ, số mặt cắt nối tiếp tờ ngã ba.
+- **Khoan nổ mìn**: tick các hộ chiếu theo loại gương, tiết diện, bước chống. Mỗi tờ có sơ đồ lỗ khoan, bảng lý lịch, sơ đồ thuốc và kíp, biện pháp an toàn, biểu đồ chu kỳ, bảng chỉ tiêu. Tự thiết kế được hộ chiếu riêng, xuất Excel.
+- **Đổi tên lò một chỗ**: sửa ô TÊN LÒ phía trên khung, tiêu đề và ghi chú trên cả bộ tờ đổi theo.
+- Danh mục tiết diện lò dùng chung, khung A3, mặt cắt thép khung chống.
+
+### THG Bản đồ
+- **Điểm đo**: nhập tệp máy đo, điểm cos theo tỷ lệ, lọc điểm, đổi cao độ, xuất điểm ra tệp.
+- **Bề mặt và đồng mức**: bề mặt TIN theo kỳ, ranh giới, lỗ, lật cạnh; đồng mức để in, tô theo cao độ hoặc cấp dốc.
+- **Phối cảnh 3D**: xem 3D trong AutoCAD, tự nhận dạng địa hình mỏ, xuất sang Blender.
+- **Ký hiệu, khung và lưới**: ký hiệu điểm, đường, vùng; sửa đồng mức; mảnh bản đồ, lưới toạ độ, khung theo tim; nhập MapInfo.
+- **Trắc địa**: hệ toạ độ và chuyển đổi, danh mục mốc, giao hội, bình sai, thủy chuẩn; đo gương, trắc dọc, trắc ngang lò; cắm mốc, quan trắc, đám mây điểm.
+
+### THG Khối lượng
+- **Mặt cắt song song**: hệ tuyến và mặt cắt nhiều bề mặt, kế hoạch vẽ trên mặt cắt, đưa lên bình đồ, tính khối lượng.
+- **Hai bề mặt**: khối lượng theo lưới ô vuông, biểu đồ, bảng Excel.
+- **Nghiệm thu**: theo Thông tư 34/2018/TT-BCT, dự kiến và đối chiếu khối lượng.
+- **Thiết kế mỏ**: thiết kế tầng, đường hào, giao tuyến, taluy; chuyển bản vẽ 2D sang 3D.
+- **Đường mỏ**: tuyến, đường 3D, trắc dọc, trắc ngang, đào đắp, cắm cong, cung độ vận chuyển.
+- **Nổ mìn lộ thiên**: lưới lỗ khoan, lượng thuốc, kíp vi sai, đường cản W, sơ đồ bãi nổ, xem 3D.
+
+### THG Địa chất
+- Lỗ khoan, hào, giếng thăm dò: vẽ lên bình đồ, xem 3D, tính khối lượng thăm dò.
+- Mặt cắt địa chất: tô nham thạch, đứt gãy, chiếu công trình thăm dò, khối lượng vỉa.
+- Vỉa và trữ lượng: chiều dày, độ tro, bề mặt vách và trụ, bình đồ đẳng trị, tính trữ lượng.
+- Địa chất đường lò: thành lò, gương lò, cột địa tầng.
+
+### THG Tiện ích
+- In PDF hàng loạt đúng khung, ghép PDF có mục lục, in ra máy in giấy.
+- Chuẩn hóa layer, thanh nổi layer; đổi chữ sang Unicode, tìm và thay chữ.
+- Bảng hai chiều với Excel, thống kê vật tư, bảng diện tích, xóa nét trùng, đánh số tăng dần, thay block hàng loạt.
+
+### Học cách dùng
+Tab **THG CAD** có hai chỗ:
+- **Hướng dẫn**: từng bước theo từng lệnh, có nút "▶ Làm ngay" chạy thử trên bản vẽ.
+- **Học thực hành**: 43 bài làm trên bản vẽ mẫu, chỉ chỗ bấm, cuối bài so kết quả với đáp số.
+
+## Yêu cầu máy
+- Windows 64-bit, AutoCAD 2022 – 2027.
+- Cần Internet khi bắt đầu dùng thử, kích hoạt và cập nhật.
 
 ## Cài đặt
 1. Vào [Releases](../../releases/latest), tải `THG-Setup-x.y.z.exe`.
@@ -48,8 +92,10 @@ Trong AutoCAD: tab **THG CAD** trên Ribbon → **Hướng dẫn** — hướng 
 ## Gỡ cài đặt
 Windows **Settings → Apps → "THG CAD"**.
 
-## Báo lỗi
-Tab **THG CAD → Thông tin**: lấy đường dẫn file nhật ký lỗi `thg.log`, gửi kèm ảnh chụp màn hình và mô tả cho tác giả Lưu Hải Nam hoặc nơi cung cấp THG CAD.
+## Góp ý và báo lỗi
+Gửi ngay trong AutoCAD: tab **THG CAD → Góp ý**, kèm được ảnh và bản vẽ. Câu trả lời xem ở "Góp ý của tôi".
+
+Không gửi được từ AutoCAD thì vào tab **THG CAD → Thông tin**, lấy đường dẫn file nhật ký lỗi `thg.log`, gửi kèm ảnh chụp màn hình và mô tả cho tác giả Lưu Hải Nam hoặc nơi cung cấp THG CAD.
 
 ## Kiểm tra file tải về (tùy chọn)
 Mỗi bản phát hành kèm file `.sha256`. Kiểm tra trong PowerShell:
