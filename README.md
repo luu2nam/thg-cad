@@ -10,7 +10,7 @@ Thẻ THG trên Ribbon chia theo công việc, các khung nút đánh số theo 
 
 | Tab trên Ribbon | Dùng để |
 |---|---|
-| **THG Hầm lò** | Lập bộ hộ chiếu lò: ngã ba, trình tự dựng vì, khoan nổ mìn |
+| **THG Hầm lò** | Lập bộ hộ chiếu lò: ngã ba, trình tự dựng vì, khoan nổ mìn, khoan thăm dò |
 | **THG Bản đồ** | Điểm đo, bề mặt, đồng mức, phối cảnh 3D, ký hiệu, khung lưới; trắc địa |
 | **THG Khối lượng** | Mặt cắt, khối lượng, nghiệm thu; thiết kế tầng, đường mỏ, nổ mìn lộ thiên |
 | **THG Địa chất** | Lỗ khoan, mặt cắt địa chất, vỉa, trữ lượng, địa chất đường lò |
@@ -22,10 +22,11 @@ Thẻ THG trên Ribbon chia theo công việc, các khung nút đánh số theo 
 - **Ngã ba**: chọn hai đường tim lò, ra tờ A3 có chiếu bằng, các mặt cắt và bảng chỉ tiêu. Lò bằng, lò thượng, lò ngầm tới 38°.
 - **Trình tự dựng vì**: tới 6 tờ, từ vì bắt mép tới khi có dầm tiến gương; số tờ, số mặt cắt nối tiếp tờ ngã ba.
 - **Khoan nổ mìn**: tick các hộ chiếu theo loại gương, tiết diện, bước chống. Mỗi tờ có sơ đồ lỗ khoan, bảng lý lịch, sơ đồ thuốc và kíp, biện pháp an toàn, biểu đồ chu kỳ, bảng chỉ tiêu. Tự thiết kế được hộ chiếu riêng, xuất Excel.
+- **Khoan thăm dò**: tờ hộ chiếu khoan thăm dò tiến trước gương cho lò đào trong than, có chiếu bằng, trắc dọc, mặt cắt và bảng lý lịch lỗ khoan.
 - **Gắn tên lò**: sửa ô TÊN LÒ phía trên khung, tiêu đề và ghi chú trên cả bộ tờ đổi theo.
 - **Tiện ích và Tùy chọn**: danh mục tiết diện lò dùng chung, tạo chuẩn, khung A3, mặt cắt thép khung chống.
 
-Nút mờ trên thẻ này là tính năng sắp có: sơ đồ vị trí, thuyết minh, đánh khuôn, khoan thăm dò, thông gió - thoát nước.
+Nút mờ trên thẻ này là tính năng sắp có: sơ đồ vị trí, thuyết minh, đánh khuôn, thông gió - thoát nước.
 
 ### THG Bản đồ
 **Bản đồ**
